@@ -213,7 +213,7 @@
   <!-- Bottom Status Strip -->
   <line x1="68" y1="268" x2="720" y2="268" stroke="url(#neonLine)" stroke-width="1.2" opacity="0.7" />
   <text x="68" y="288" class="mono" font-size="11.5" fill="#94A3B8" letter-spacing="1">
-    ACTIVE MODULE: AETHERIUS RPG + AI  |  MODE: CONTINUOUS LEARNING  |  STACK: MULTI-DOMAIN
+    MODE: CONTINUOUS LEARNING  |  FOCUS: HARDWARE TO CLOUD  |  STACK: MULTI-DOMAIN
   </text>
 
   <!-- Right Side Futuristic HUD Core -->
@@ -236,7 +236,7 @@
     <polygon points="1035,120 1070,140 1070,180 1035,200 1000,180 1000,140"
              fill="#0E1730" stroke="url(#frameGrad)" stroke-width="2" filter="url(#glowCyan)" />
 
-    <!-- Core Symbol (MR / Circuit) -->
+    <!-- Core Symbol -->
     <text x="1035" y="167" text-anchor="middle" class="mono" font-size="24" font-weight="800" fill="#7DF9FF" filter="url(#glowSoft)">
       &lt;/&gt;
     </text>
