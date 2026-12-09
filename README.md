@@ -63,11 +63,11 @@ status: Aprendendo continuamente e construindo soluções completas — do hardw
 
 | Domínio | Tecnologias & Ferramentas |
 | :--- | :--- |
-| **Programação & Web** | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00F0FF) ![Flask](https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=FFFFFF) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00F0FF) ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=8B5CF6) ![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00F0FF) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=00F0FF) ![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=8B5CF6) |
+| **Programação & Web** | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00F0FF) ![Flask](https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=FFFFFF) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00F0FF) ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=8B5CF6) ![CSS](https://img.shields.io/badge/CSS-0D1117?style=for-the-badge&logo=css&logoColor=00F0FF) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=00F0FF) ![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=8B5CF6) |
 | **DevOps & Sistemas** | ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00F0FF) ![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00F0FF) ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=8B5CF6) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=00F0FF) ![Bash](https://img.shields.io/badge/Shell_Script-0D1117?style=for-the-badge&logo=gnubash&logoColor=8B5CF6) |
 | **Segurança da Informação** | ![AppSec](https://img.shields.io/badge/AppSec-0D1117?style=for-the-badge&logo=owasp&logoColor=8B5CF6) ![Hardening](https://img.shields.io/badge/Linux_Hardening-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00F0FF) ![Networks](https://img.shields.io/badge/Redes_%26_Protocolos-0D1117?style=for-the-badge&logo=wireshark&logoColor=00F0FF) |
 | **Eletrônica & Hardware** | ![Eletrônica](https://img.shields.io/badge/Circuitos_%26_Embarcados-0D1117?style=for-the-badge&logo=arduino&logoColor=00F0FF) ![IoT](https://img.shields.io/badge/Hardware_%26_IoT-0D1117?style=for-the-badge&logo=raspberrypi&logoColor=8B5CF6) ![C/C++](https://img.shields.io/badge/C_%26_C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00F0FF) |
-| **IA & Automação** | ![Google Gemini](https://img.shields.io/badge/Google_Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=00F0FF) ![LLMs](https://img.shields.io/badge/AI_Integration-0D1117?style=for-the-badge&logo=openai&logoColor=8B5CF6) |
+| **IA & Automação** | ![Google Gemini](https://img.shields.io/badge/Google_Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=00F0FF) ![AI & LLMs](https://img.shields.io/badge/LLMs_%26_Agentes-0D1117?style=for-the-badge&logo=probot&logoColor=8B5CF6) |
 
 </div>
 
@@ -78,13 +78,6 @@ status: Aprendendo continuamente e construindo soluções completas — do hardw
 </div>
 
 ### `>_ $ ./telemetry --stats`
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MaxRodolfo&show_icons=true&hide_border=false&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&icon_color=8B5CF6&border_color=1E293B&border_radius=12&locale=pt-br" alt="Estatísticas do GitHub de Max Rodolfo" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaxRodolfo&layout=compact&hide_border=false&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&border_color=1E293B&border_radius=12&locale=pt-br" alt="Linguagens mais usadas por Max Rodolfo" />
-</div>
-
-<br />
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=MaxRodolfo&theme=tokyonight&background=0D1117&border=1E293B&ring=00F0FF&fire=8B5CF6&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=94A3B8&border_radius=12&locale=pt_BR" alt="Sequência de Contribuições" />
