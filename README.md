@@ -27,31 +27,9 @@ areas_de_foco:
   - Segurança da Informação     # hardening, defesa web, boas práticas de segurança
   - DevOps & Infraestrutura     # Linux, containers, automação e CI/CD
   - Programação & IA            # Python, Flask, arquitetura web e agentes/LLMs
-projeto_atual: Aetherius (Sistema RPG de Evolução Pessoal com IA)
-status: Aprendendo continuamente e construindo soluções completas — do hardware ao deploy.
+abordagem: Do baixo nível em hardware e Linux até segurança, automação e software.
+status: Aprendendo continuamente e explorando soluções completas em tecnologia.
 ```
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</div>
-
-### `>_ $ ./show_featured_project.sh`
-
-<div align="center">
-  <a href="https://github.com/MaxRodolfo/Aetherius">
-    <img src="./assets/aetherius-card.svg" alt="Projeto em Destaque: Aetherius" width="92%" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/MaxRodolfo/Aetherius">
-    <img src="https://img.shields.io/badge/EXPLORAR_REPOSITÓRIO_AETHERIUS-081A2E?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D1117" alt="Explorar Aetherius" />
-  </a>
-</div>
-
-<br />
 
 <div align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
